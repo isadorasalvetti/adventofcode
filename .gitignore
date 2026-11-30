@@ -1,20 +1,29 @@
+*input.txt
 */input/
 */_input/
 */_tigerInput/
 */_sample/
 
-*/__pycache__/
+*/__pycache__
 *.py[cod]
 *$py.class
-*/.idea
 
-*/.calva/*
-*/.clj-kondo/*
-*/.lein-repl-history
+.lsp/*
+.clj-kondo/*
+
 */.lsp/*
-*/.nrepl-port
-*/target/*
+*/.clj-kondo/*
 
-*input.txt
+**/.idea
+**/.vscode
+*/.calva
+*/.lein-repl-history
+*/.nrepl-port
+**/target
+
 *.exe
-2025/.vscode/*
+
+
+2025/day10/z3/*
+
+

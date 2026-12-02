@@ -1,18 +1,16 @@
 # Order: roygbv
 
-OD  ← ⊂ @r ⇌ "oygbv"
-INP ← &fras "input.txt"
+PRIO ← ⊂ @r ⇌ "oygbv"
+INP  ← ⊂ @r &fras "input.txt"
+IL   ← ⧻ INP
 
 BETTERBOT ← (
-  ⊂ OD INP
+  ⊂ PRIO INP
   ⊛
-  ↘ ⧻OD
+  ↘ ⧻PRIO
   ⍆
-  ˜⊏ OD
-  ⊂ @r
+  ˜⊏ PRIO
 )
-
-IL ← ⧻ BETTERBOT
 
 GETDIST ← (
   ↘ +1 ⤚⊗ "roygbvroygbv"

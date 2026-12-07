@@ -80,7 +80,7 @@ Operator ← (
 MakeCandidatesList ← (⊞(⍜⊡◌ [0 0]) Operations Input)
 FilterCandidates ← (
   ∩≡□
-  ⟜˜⌕
+  ⟜˜∊
   ⊙(=0)
   ˜▽
   ≡°□
@@ -94,7 +94,7 @@ Solve ← |3 (
   ⊃(FilterCandidates ⊙◌∘|⍆◴⋅∘|◴⊂ ⊙◌∘)
   ≡Operator
   ◴FilterMaxDigits
-  ⍣Solve ∘
+  ⍣Solve (∘◌)
 )
 
 Solve [0] [] [] # To execute, acc, seen

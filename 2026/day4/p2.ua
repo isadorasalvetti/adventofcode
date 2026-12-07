@@ -1,5 +1,5 @@
 Code ← (
-  &fras "input.txt"
+  &fras "sample.txt"
   ⊸≠@\n
   ▽
 )
@@ -17,7 +17,7 @@ IsPeriodW ← (
   ⨬(×0)× ⊸=1
 )
 
-Tries ← (⌊ ÷ 10 ⧻ Code)
+Tries ← (⌊ ÷ 1 ⧻ Code)
 ScanCode ← (
   ⊸Tries
   + 1 ⇡

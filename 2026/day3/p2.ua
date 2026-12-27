@@ -3,7 +3,6 @@ TREES ← (
   ⊸≠ @\n
   ⊜∘
   = @#
-  ⊚
 )
 
 RotateCC ← (⊂ ⊃(⊣|× ¯1 ⊢))
@@ -16,17 +15,17 @@ MakeSquareEdge ← (
   -
 )
 
+ForestMap ← TREES "input.txt"
+Forest    ← ⊚ForestMap
+
 IsSquare ← (
-  ⊃(/+ ∊¤⊢|/+ ∊¤⊣)
+  ⊃(⬚0˜⊡ForestMap ⊢|⬚0˜⊡ForestMap ⊣)
   = 2 +
 )
 
-Forest ← TREES "input.txt"
 ⧅< 2 Forest
-?
 ≡MakeSquareEdge
-?
-≡(˜IsSquare Forest)
+≡IsSquare
 ÷2 /+
 
 # MakeSquareEdge [[0 0] [0 1]]

@@ -6,7 +6,6 @@ ParseLine ← (
   ⊂
 )
 
-# MakeEmptySquare ← (⬚0 ˜↯ [](⊂⊸∘)) # Takes a scalar
 MakePoint   ← (⊞⊂∩°□⊢⟜⊣)
 AddReverses ← (⊂≡⇌ ⊸∘)
 Trim ← (
@@ -15,12 +14,6 @@ Trim ← (
   ⟜▽
   ≡▽¤
 )
-
-# Is slow
-# /↥⊸♭ # Max point
-# MakeEmptySquare
-# ˜(∧(⊙◌ ⍜⊡ 1))
-# ⊙◌ ⍜⊡ 0 [0 0]
 
 ParseAsGrid ← (
   &fras
@@ -42,15 +35,16 @@ GetCorners ← (
 )
 
 GetConnections ← (
+  ?
   ◡▽
   /↥
   ↥
 )
 
-ParseAsGrid "Input.txt"
+ParseAsGrid "input.txt"
 ⊸GetCorners
-# do GetConnections
-# = 1⧻⊚=0
-
-⍢(GetConnections|≠ 1⧻⊚=0)
-+1 ⊚ = 0
+?
+GetConnections
+⊚
+# ⍢(GetConnections|≠ 1⧻⊚=0)
+# +1 ⊚ = 0
